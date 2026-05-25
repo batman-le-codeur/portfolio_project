@@ -1,0 +1,14 @@
+{
+  "nom": "iai finary",
+  "date_creation": "2026-05-25T17:31:05.460796",
+  "version": "1.0",
+  "actifs": [
+    {
+      "type": "Obligation",
+      "nom": "cemac",
+      "valeur_nominale": 1000.0,
+      "taux_interet": 3.0,
+      "duree": 5
+    }
+  ]
+}

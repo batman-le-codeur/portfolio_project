@@ -1,0 +1,37 @@
+{
+  "nom": "Portefeuille Diversifié 2026",
+  "date_creation": "2026-05-25T17:37:37.889869",
+  "version": "1.0",
+  "actifs": [
+    {
+      "type": "Action",
+      "nom": "APPLE",
+      "prix_achat": 120.0,
+      "prix_actuel": 130.0,
+      "dividende": 30.0,
+      "quantite": 5
+    },
+    {
+      "type": "Action",
+      "nom": "LVMH",
+      "prix_achat": 18000.0,
+      "prix_actuel": 18000.0,
+      "dividende": 1500.0,
+      "quantite": 3
+    },
+    {
+      "type": "Crypto",
+      "nom": "BTC",
+      "prix_achat": 50000.0,
+      "prix_actuel": 42000.0,
+      "quantite": 4.0
+    },
+    {
+      "type": "Crypto",
+      "nom": "ETH",
+      "prix_achat": 100000.0,
+      "prix_actuel": 125000.0,
+      "quantite": 3.0
+    }
+  ]
+}
